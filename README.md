@@ -1,4 +1,4 @@
-<img width="869" height="439" alt="image" src="https://github.com/user-attachments/assets/934fcf88-b53c-4224-b58a-6ebe35eba8f7" /># Lodwar Flood Detection and Forecasting
+
 *Remote sensing and machine learning for flood mapping and early warning in Lodwar Town, Turkwel Basin, Kenya*
 
 ## Author
