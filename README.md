@@ -1,4 +1,4 @@
-# Lodwar Flood Detection and Forecasting
+<img width="869" height="439" alt="image" src="https://github.com/user-attachments/assets/934fcf88-b53c-4224-b58a-6ebe35eba8f7" /># Lodwar Flood Detection and Forecasting
 *Remote sensing and machine learning for flood mapping and early warning in Lodwar Town, Turkwel Basin, Kenya*
 
 ## Author
@@ -81,7 +81,7 @@ A standard laptop with internet access. No GPU is needed. A Google Earth Engine 
 
 **Output:** Flood-extent map, Lodwar Town, Turkwel Basin, Kenya.
 
-![Flood extent map of Lodwar Town](figures/Flood_Extent_Map.jpg)
+![Flood Extent Map of Lodwar Town](https://github.com/user-attachments/assets/934fcf88-b53c-4224-b58a-6ebe35eba8f7)
 
 *Figure 1. Flood-inundated areas (red/purple) from Sentinel-2 NDWI analysis, overlaid on satellite imagery. Basemap imagery: Google/Airbus/CNES.*
 
