@@ -3,7 +3,7 @@
 
 ## Author
 **Haileyesus Belay Lakew**
-International Water Management Institute (IWMI), Addis Ababa, Ethiopia
+Centre for Water Research, Institute of Water, Environment, and Climate Research, Addis Ababa University,  and International Water Management Institute (IWMI), Addis Ababa, Ethiopia 
 Co-authors: Meron Teferi Taye, O. Lino, E. Dyer
 
 ## Introduction
